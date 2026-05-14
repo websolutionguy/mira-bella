@@ -1,0 +1,97 @@
+export const BUSINESS_INFO = {
+  name: "Mira Bella Salon",
+  phone: "+1 209-839-8184",
+  address: "63 W 10th St, Tracy, CA, United States, California",
+  facebook: "https://www.facebook.com/profile.php?id=100069950987875",
+  whatsapp: "https://wa.me/12098398184",
+  hours: [
+    { day: "Monday", time: "10:00 AM - 7:00 PM" },
+    { day: "Tuesday", time: "10:00 AM - 7:00 PM" },
+    { day: "Wednesday", time: "10:00 AM - 7:00 PM" },
+    { day: "Thursday", time: "10:00 AM - 8:00 PM" },
+    { day: "Friday", time: "10:00 AM - 8:00 PM" },
+    { day: "Saturday", time: "9:00 AM - 6:00 PM" },
+    { day: "Sunday", time: "Closed" },
+  ],
+};
+
+export const SERVICES = [
+  {
+    id: "haircuts",
+    title: "Haircuts & Hairstyling",
+    description: "Expert precision cutting and styling tailored to your unique facial features and hair type.",
+    benefits: ["Customized consultation", "Deep conditioning wash", "Professional blowout styling"],
+    duration: "60 mins",
+    image: "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&q=80&w=800",
+  },
+  {
+    id: "coloring",
+    title: "Coloring & Highlights",
+    description: "Multi-dimensional color services from subtle highlights to bold transformations.",
+    benefits: ["Color matching expertise", "Premium ammonia-free options", "UV protection finish"],
+    duration: "120-180 mins",
+    image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&q=80&w=800",
+  },
+  {
+    id: "balayage",
+    title: "Balayage & Fashion",
+    description: "Hand-painted techniques for natural sun-kissed looks or vibrant fashion pigments.",
+    benefits: ["Seamless blending", "Low maintenance growth", "Olaplex bond protection"],
+    duration: "180+ mins",
+    image: "https://plus.unsplash.com/premium_photo-1669675935836-8ed23a3be37e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  },
+  {
+    id: "bridal",
+    title: "Bridal & Events",
+    description: "Sophisticated styling for your most memorable moments.",
+    benefits: ["Style trial included", "Longevity techniques", "Accessory placement"],
+    duration: "90 mins",
+    image: "https://images.unsplash.com/photo-1520333789090-1afc82db536a?auto=format&fit=crop&q=80&w=800",
+  },
+  {
+    id: "makeup",
+    title: "Makeup Services",
+    description: "Professional application for daily wear, photography, or special occasions.",
+    benefits: ["Skin prep included", "Lash application", "HD camera-ready finish"],
+    duration: "45-75 mins",
+    image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&q=80&w=800",
+  },
+  {
+    id: "treatments",
+    title: "Hair Treatments",
+    description: "Restorative care for damaged, dry, or chemically treated hair.",
+    benefits: ["Scalp analysis", "Infrared heat infusion", "Long-term health plan"],
+    duration: "45 mins",
+    image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800",
+  },
+];
+
+export const BLOG_POSTS = [
+  {
+    id: 1,
+    title: "How to Maintain Your Balayage At Home",
+    excerpt: "Discover the professional secrets to keeping your hand-painted color vibrant for months...",
+    author: "Mira Bella Team",
+    date: "Oct 12, 2025",
+    category: "Hair Care",
+    image: "https://images.unsplash.com/photo-1769029270594-26ce033ca6fc?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  },
+  {
+    id: 2,
+    title: "Bridal Beauty Checklist: 6 Months Out",
+    excerpt: "Your timeline for achieving the perfect hair and skin before your big day...",
+    author: "Stylist Emma",
+    date: "Nov 5, 2025",
+    category: "Bridal",
+    image: "https://images.unsplash.com/photo-1684868264466-4c4fcf0a5b37?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  },
+  {
+    id: 3,
+    title: "Trending Hair Colors for 2026",
+    excerpt: "From mushroom blonde to deep cherry chocolate, see what's trending this season...",
+    author: "Mira Bella Team",
+    date: "Dec 1, 2025",
+    category: "Trends",
+    image: "https://images.unsplash.com/photo-1583021840104-56ae15f0392f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  },
+];
